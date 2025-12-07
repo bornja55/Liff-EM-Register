@@ -6,7 +6,7 @@
 // Configuration
 const CONFIG = {
   // TODO: Replace with your LIFF ID from LINE Developers Console
-  liffId: 'YOUR_LIFF_ID_HERE',
+  liffId: '2008644164-1XYEX39W',
 
   // API endpoint (Cloudflare Worker)
   apiEndpoint: 'https://api.englishmania.co.th/register'
